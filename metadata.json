@@ -1,0 +1,6 @@
+{
+  "name": "HeatShield — Occupational Heat Safety & Proof of Protection",
+  "description": "AI-powered occupational heat-risk monitoring, smart work-rest scheduling, and worker protection compliance platform for outdoor workforces across Ahmedabad and India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
